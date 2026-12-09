@@ -1,0 +1,398 @@
+
+
+
+HTML simgesi
+index-v2
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuessMe - Gizlilik Politikası | Privacy Policy</title>
+    <style>
+        :root {
+            --primary: #7c3aed;
+            --secondary: #ec4899;
+            --accent: #3b82f6;
+            --orange: #f97316;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f172a;
+                --card-bg: #1e293b;
+                --text: #f1f5f9;
+                --muted: #94a3b8;
+                --border: #334155;
+            }
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--orange));
+            color: #ffffff;
+            padding: 38px 28px;
+            border-radius: 24px;
+            text-align: center;
+            margin-bottom: 22px;
+            box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.25);
+        }
+        header h1 {
+            font-size: 1.95rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        header p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .lang-btn {
+            background: var(--card-bg);
+            color: var(--text);
+            border: 2px solid var(--border);
+            padding: 10px 22px;
+            border-radius: 999px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+        }
+        .lang-section {
+            display: none;
+        }
+        .lang-section.active {
+            display: block;
+        }
+        .meta-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 20px 24px;
+            margin-bottom: 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            font-size: 0.95rem;
+        }
+        .meta-item strong {
+            display: block;
+            color: var(--primary);
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+        h2 {
+            font-size: 1.22rem;
+            color: var(--primary);
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border);
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 12px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: 32px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GUESSME – GİZLİLİK POLİTİKASI &bull; PRIVACY POLICY</h1>
+            <p>Beni Ne Kadar Tanıyorsun? &bull; How Well Do You Know Me?</p>
+        </header>
+
+        <div class="lang-switcher">
+            <button id="btn-tr" class="lang-btn active" onclick="switchLang('tr')">TÜRKÇE</button>
+            <button id="btn-en" class="lang-btn" onclick="switchLang('en')">ENGLISH</button>
+        </div>
+
+        <!-- TÜRKÇE BÖLÜM -->
+        <div id="content-tr" class="lang-section active">
+            <div class="meta-card">
+                <div class="meta-item">
+                    <strong>SON GÜNCELLEME</strong>
+                    9 Aralık 2026
+                </div>
+                <div class="meta-item">
+                    <strong>UYGULAMA ADI</strong>
+                    GuessMe
+                </div>
+                <div class="meta-item">
+                    <strong>VERİ SORUMLUSU</strong>
+                    Sonnur Örnek / Tigers Medya ve Tasarım
+                </div>
+                <div class="meta-item">
+                    <strong>İLETİŞİM E-POSTA</strong>
+                    <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>
+                </div>
+            </div>
+
+            <section>
+                <h2>GİRİŞ VE YASAL KAPSAM</h2>
+                <p>Bu Gizlilik Politikası, <strong>GuessMe</strong> mobil uygulaması ("Uygulama") kullanıldığında kullanıcı verilerinin nasıl işlendiğini, saklandığını ve korunduğunu açıklamak amacıyla hazırlanmıştır. Metin, Türkiye Cumhuriyeti <strong>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK)</strong> ile uluslararası veri koruma standartları (<strong>GDPR</strong> ve Google Play Geliştirici Program Politikaları) çerçevesinde oluşturulmuştur.</p>
+            </section>
+
+            <section>
+                <h2>1. VERİ SORUMLUSU VE İLETİŞİM</h2>
+                <p>Uygulama kapsamında işlenen verilerle ilgili soru, talep veya başvurularınızı doğrudan geliştiriciye iletebilirsiniz:</p>
+                <ul>
+                    <li><strong>Veri Sorumlusu:</strong> Sonnur Örnek (Tigers Medya ve Tasarım)</li>
+                    <li><strong>İletişim Adresi:</strong> <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. TOPLANAN VE İŞLENEN VERİ TÜRLERİ</h2>
+                <p>GuessMe, temel oyun deneyimini misafir modunda ve zorunlu kişisel kimlik bilgisi talep etmeden sunacak şekilde tasarlanmıştır.</p>
+                <ul>
+                    <li><strong>Profil ve Oyun Verileri:</strong> Kullanıcı adı (takma ad), seçilen avatar/profil fotoğrafı, dil tercihi (20 desteklenen dil arasından), açık/koyu tema tercihi, puanlar, seviyeler, günlük seri sayacı, rozetler, favori sorular ve kullanıcı tarafından oluşturulan özel sorular/cevaplar.</li>
+                    <li><strong>Cihaz ve Yerel Depolama Verileri:</strong> Çevrimdışı oyun akışı, ilerleme kaydı ve tercihlerin uygulama kapatılıp açıldığında korunması için cihaz içi yerel depolama verileri.</li>
+                    <li><strong>Reklam ve Satın Alma Altyapısı Verileri (Aktif/Planlanan Entegrasyonlar):</strong> Uygulamada Google AdMob reklam altyapısı (ana ekran banner alanları, oyun sonu kontrollü geçiş reklamları ve isteğe bağlı ödüllü reklamlar; soru aralarında reklam gösterilmez) ve <strong>GuessMe Premium</strong> satın alma/abonelik altyapısı yer alır. Reklam ve satın alma modülleri aktif olarak çalıştırıldığında veya ilgili hizmetler devreye alındığında reklam tanımlayıcıları, satın alma durumları ve teknik tanılamalar ilgili sağlayıcıların politikalarına tabi olarak işlenir.</li>
+                    <li><strong>İleriye Dönük Sunucu / Sosyal Özellik Altyapısı:</strong> Uygulama mimarisi, ileride <strong>Supabase</strong> entegrasyonuyla arkadaş ekleme, davet kodları/bağlantıları, liderlik tabloları ve çok oyunculu/sosyal özelliklerin desteklenebileceği şekilde planlanmıştır. İlgili sunucu özellikleri aktif olarak devreye alınmadıkça veya kullanıcı açıkça etkileşim kurmadıkça gerçek zamanlı sunucu senkronizasyonu yapılmaz.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. VERİ İŞLEME AMAÇLARI VE HUKUKİ SEBEPLER</h2>
+                <p>Verileriniz aşağıdaki amaçlarla ve KVKK Madde 5 / GDPR Madde 6 kapsamındaki hukuki dayanaklara göre işlenir:</p>
+                <ul>
+                    <li><strong>Oyun ve Uygulama İşlevselliği:</strong> Soruların ve cevapların eşleştirilmesi, puanlama, sonuç ekranlarının oluşturulması, dil ve tema ayarlarının uygulanması (bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması).</li>
+                    <li><strong>Güvenlik ve Adil Oyun:</strong> Özel cevapların diğer oyunculara önceden gösterilmemesi, çevrimiçi özellikler aktif olduğunda kullanıcı engelleme ve şikâyet mekanizmalarının işletilmesi, kötüye kullanımın önlenmesi (veri sorumlusunun meşru menfaati).</li>
+                    <li><strong>Yasal Yükümlülükler:</strong> İlgili mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi.</li>
+                    <li><strong>Açık Rıza:</strong> Reklam kişiselleştirme, analitik veya pazarlama/sosyal özellikler gerektirdiği hallerde açık rızanızın bulunması.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. GİZLİLİK, İZİNLER VE GÜVENLİK İLKELERİ</h2>
+                <ul>
+                    <li><strong>Gereksiz Bilgi İstenmez:</strong> Gerçek ad-soyad kullanımı zorunlu değildir; uygulama misafir kullanıcı olarak oynanabilir.</li>
+                    <li><strong>Rehber Erişimi Zorunlu Değildir:</strong> Arkadaş davetleri Android paylaşım menüsü ve davet kodları/bağlantıları üzerinden yürütülebilir; cihaz rehberine erişim zorunlu tutulmaz.</li>
+                    <li><strong>Gereksiz Cihaz İzinleri Talep Edilmez:</strong> Uygulama yalnızca işlevinin gerektirdiği izinleri hedefler.</li>
+                    <li><strong>Cevap Gizliliği:</strong> Kullanıcının kendi belirlediği özel cevaplar ve test sonuçları, oyun akışı ve kural seti dışında diğer oyunculara önceden ifşa edilmez.</li>
+                    <li><strong>Teknik ve İdari Tedbirler:</strong> Yerel verilerin bütünlüğünü ve güvenliğini korumak için uygun teknik ve organizasyonel önlemler uygulanır.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. VERİ SAKLAMA SÜRESİ VE HESAP / VERİ SİLME</h2>
+                <p>Yerel cihaz verileri, siz uygulamayı kullanmaya devam ettiğiniz, uygulama verilerini temizlediğiniz veya uygulamayı cihazınızdan kaldırdığınız sürece saklanır.</p>
+                <p>Uygulama içinde <strong>hesap silme seçeneği</strong> sunulur. Hesabınızı veya verilerinizi silmek istediğinizde uygulama içi silme seçeneğini kullanabilir ya da <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a> adresine e-posta göndererek talebinizi iletebilirsiniz. Yasal saklama yükümlülükleri saklı kalmak kaydıyla silme talepleri makul süre içinde işleme alınır.</p>
+            </section>
+
+            <section>
+                <h2>6. ÜÇÜNCÜ TARAFLAR VE YURT DIŞINA VERİ AKTARIMI</h2>
+                <p>Uygulama; reklam altyapısı (Google AdMob), uygulama içi satın alma/abonelik altyapısı ve ileride devreye alınabilecek bulut/veritabanı hizmetleri (örneğin Supabase) gibi üçüncü taraf teknoloji sağlayıcılarıyla entegre çalışabilir. Bu sağlayıcıların sunucularının yurt dışında bulunması halinde, KVKK Madde 9 ve GDPR hükümlerine uygun gerekli güvenceler ve bilgilendirmeler sağlanır.</p>
+            </section>
+
+            <section>
+                <h2>7. KULLANICI HAKLARI (KVKK MADDE 11 VE GDPR)</h2>
+                <p>İlgili mevzuat uyarınca şu haklara sahipsiniz:</p>
+                <ul>
+                    <li>Verilerinizin işlenip işlenmediğini öğrenme ve buna ilişkin bilgi talep etme,</li>
+                    <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+                    <li>Yurt içinde veya yurt dışında verilerin aktarıldığı üçüncü kişileri bilme,</li>
+                    <li>Eksik veya yanlış işlenmiş verilerin düzeltilmesini isteme,</li>
+                    <li>Kanuni şartlar çerçevesinde verilerin silinmesini veya yok edilmesini isteme,</li>
+                    <li>İşlemenin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+                    <li>Kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme.</li>
+                </ul>
+                <p>Haklarınızı kullanmak için <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a> adresine başvurabilirsiniz.</p>
+            </section>
+
+            <section>
+                <h2>8. ÇOCUKLARIN GİZLİLİĞİ</h2>
+                <p>GuessMe genel kitleye yönelik bir sosyal oyun uygulamasıdır. Çocuklara yönelik özel veri işleme süreçlerinde yürürlükteki yasal yaş sınırlarına ve ebeveyn/veli onay kurallarına uyulur. Ebeveyn veya velilerin, çocuklarına ait verilerle ilgili silme veya itiraz taleplerini <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a> adresine iletmeleri yeterlidir.</p>
+            </section>
+
+            <section>
+                <h2>9. POLİTİKA DEĞİŞİKLİKLERİ</h2>
+                <p>Uygulama özelliklerinde (örneğin yeni oyun modları, Google AdMob/Premium akışları veya Supabase sunucu entegrasyonları) ya da yasal düzenlemelerde değişiklik olması halinde bu Gizlilik Politikası güncellenir ve güncel sürüm GitHub Pages sayfasında yayımlandığı tarihte yürürlüğe girer.</p>
+            </section>
+        </div>
+
+        <!-- ENGLISH SECTION -->
+        <div id="content-en" class="lang-section">
+            <div class="meta-card">
+                <div class="meta-item">
+                    <strong>LAST UPDATED</strong>
+                    December 9, 2026
+                </div>
+                <div class="meta-item">
+                    <strong>APPLICATION NAME</strong>
+                    GuessMe
+                </div>
+                <div class="meta-item">
+                    <strong>DATA CONTROLLER</strong>
+                    Sonnur Örnek / Tigers Medya ve Tasarım
+                </div>
+                <div class="meta-item">
+                    <strong>CONTACT EMAIL</strong>
+                    <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>
+                </div>
+            </div>
+
+            <section>
+                <h2>INTRODUCTION AND LEGAL SCOPE</h2>
+                <p>This Privacy Policy explains how user data is processed, stored, and protected when using the <strong>GuessMe</strong> mobile application ("Application"). This policy has been drafted in compliance with the <strong>Turkish Personal Data Protection Law No. 6698 (KVKK)</strong> as well as international data protection standards, including the <strong>General Data Protection Regulation (GDPR)</strong> and Google Play Developer Program Policies.</p>
+            </section>
+
+            <section>
+                <h2>1. DATA CONTROLLER AND CONTACT INFORMATION</h2>
+                <p>You may direct any questions, requests, or applications regarding the processing of your data within the Application directly to the developer:</p>
+                <ul>
+                    <li><strong>Data Controller:</strong> Sonnur Örnek (Tigers Medya ve Tasarım)</li>
+                    <li><strong>Contact Email:</strong> <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. TYPES OF DATA COLLECTED AND PROCESSED</h2>
+                <p>GuessMe is designed to offer its core gameplay experience in guest mode without requiring mandatory real-name identification.</p>
+                <ul>
+                    <li><strong>Profile and Gameplay Data:</strong> Username (nickname), selected avatar/profile picture, language preference (among 20 supported languages), light/dark theme preference, scores, levels, daily streak counter, badges, favorite questions, and user-created custom questions/answers.</li>
+                    <li><strong>Device and Local Storage Data:</strong> On-device local storage data used to preserve offline gameplay flow, progress records, and user preferences when the Application is closed and reopened.</li>
+                    <li><strong>Advertising and In-App Purchase Infrastructure Data (Active/Planned Integrations):</strong> The Application incorporates Google AdMob advertising infrastructure (banner spaces on the home screen, controlled interstitial ads after game completion, and optional rewarded ads; no ads are displayed between questions) and <strong>GuessMe Premium</strong> purchase/subscription infrastructure. When advertising or purchase modules are actively enabled, advertising identifiers, purchase statuses, and technical diagnostics are processed in accordance with the respective providers' policies.</li>
+                    <li><strong>Future Server / Social Feature Infrastructure:</strong> The Application's architecture is designed to support future <strong>Supabase</strong> integration for adding friends, invite codes/links, leaderboards, and multiplayer/social features. Real-time server synchronization does not occur unless those server features are actively deployed and engaged by the user.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. PURPOSES AND LEGAL BASES FOR PROCESSING</h2>
+                <p>Your data is processed for the following purposes under the legal bases set forth in Article 5 of KVKK and Article 6 of GDPR:</p>
+                <ul>
+                    <li><strong>Gameplay and Application Functionality:</strong> Matching questions and answers across languages, calculating scores, generating result screens, and applying language and theme settings (performance of a contract/service).</li>
+                    <li><strong>Security and Fair Play:</strong> Ensuring private answers are not revealed prematurely to other players, operating user blocking and reporting mechanisms when online features are active, and preventing abuse (legitimate interest of the data controller).</li>
+                    <li><strong>Legal Obligations:</strong> Compliance with applicable statutory and regulatory obligations.</li>
+                    <li><strong>Explicit Consent:</strong> Where required for personalized advertising, analytics, or optional social/marketing features, based on your explicit consent.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. PRIVACY, PERMISSIONS, AND SECURITY PRINCIPLES</h2>
+                <ul>
+                    <li><strong>No Unnecessary Personal Information:</strong> Providing a real legal name is not mandatory; the Application can be played as a guest user.</li>
+                    <li><strong>No Mandatory Contacts Access:</strong> Friend invitations can be shared via the Android system share sheet and invite codes/links; access to your device contacts is not required.</li>
+                    <li><strong>Minimal Device Permissions:</strong> The Application only requests permissions strictly necessary for its intended functionality.</li>
+                    <li><strong>Answer Confidentiality:</strong> User-defined private answers and quiz results are not disclosed to other players outside the designated gameplay rules.</li>
+                    <li><strong>Technical and Organizational Safeguards:</strong> Appropriate technical and administrative measures are implemented to protect the integrity and security of stored data.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. DATA RETENTION AND ACCOUNT / DATA DELETION</h2>
+                <p>Local on-device data is retained as long as you continue using the Application, until you clear the Application's data, or until you uninstall the Application from your device.</p>
+                <p>An <strong>account deletion option</strong> is provided within the Application. If you wish to delete your account or associated data, you may use the in-app deletion feature or send an email request to <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>. Deletion requests are processed within a reasonable timeframe, subject to mandatory legal retention obligations.</p>
+            </section>
+
+            <section>
+                <h2>6. THIRD PARTIES AND INTERNATIONAL DATA TRANSFERS</h2>
+                <p>The Application may integrate with third-party technology providers such as advertising networks (Google AdMob), in-app billing providers, and future cloud/database infrastructure (such as Supabase). Where such providers operate servers outside your country of residence, appropriate safeguards and notices are maintained in compliance with Article 9 of KVKK and GDPR cross-border transfer rules.</p>
+            </section>
+
+            <section>
+                <h2>7. USER RIGHTS (KVKK ARTICLE 11 AND GDPR)</h2>
+                <p>Under applicable data protection laws, you have the right to:</p>
+                <ul>
+                    <li>Learn whether your personal data is being processed and request information regarding such processing,</li>
+                    <li>Learn the purpose of processing and whether data is used in accordance with that purpose,</li>
+                    <li>Know the third parties to whom your data is transferred domestically or abroad,</li>
+                    <li>Request rectification of incomplete or inaccurate data,</li>
+                    <li>Request erasure or destruction of personal data under statutory conditions,</li>
+                    <li>Object to outcomes produced exclusively through automated processing,</li>
+                    <li>Request compensation for damages arising from unlawful data processing.</li>
+                </ul>
+                <p>To exercise your rights, please contact <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>.</p>
+            </section>
+
+            <section>
+                <h2>8. CHILDREN'S PRIVACY</h2>
+                <p>GuessMe is a general-audience social game. Any data processing involving minors adheres to applicable legal age thresholds and parental/guardian consent requirements. Parents or legal guardians may contact <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a> at any time to request the deletion of data relating to their child.</p>
+            </section>
+
+            <section>
+                <h2>9. CHANGES TO THIS PRIVACY POLICY</h2>
+                <p>This Privacy Policy may be updated to reflect new Application features (such as additional game modes, Google AdMob/Premium flows, or Supabase server integrations) or legal changes. Updates become effective upon publication on this GitHub Pages site.</p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 GuessMe &bull; Sonnur Örnek / Tigers Medya ve Tasarım. Tüm hakları saklıdır / All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('content-tr').classList.remove('active');
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('btn-tr').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            document.documentElement.lang = lang;
+        }
+    </script>
+</body>
+</html>
+Analiz ediliyor
