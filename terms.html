@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuessMe - Hizmet Şartları | Terms of Service</title>
+    <style>
+        :root {
+            --primary: #7c3aed;
+            --secondary: #ec4899;
+            --accent: #3b82f6;
+            --orange: #f97316;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f172a;
+                --card-bg: #1e293b;
+                --text: #f1f5f9;
+                --muted: #94a3b8;
+                --border: #334155;
+            }
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--orange));
+            color: #ffffff;
+            padding: 38px 28px;
+            border-radius: 24px;
+            text-align: center;
+            margin-bottom: 22px;
+            box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.25);
+        }
+        header h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        header p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .lang-btn {
+            background: var(--card-bg);
+            color: var(--text);
+            border: 2px solid var(--border);
+            padding: 10px 22px;
+            border-radius: 999px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+        }
+        .lang-section {
+            display: none;
+        }
+        .lang-section.active {
+            display: block;
+        }
+        .meta-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 20px 24px;
+            margin-bottom: 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            font-size: 0.95rem;
+        }
+        .meta-item strong {
+            display: block;
+            color: var(--primary);
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+        h2 {
+            font-size: 1.22rem;
+            color: var(--primary);
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border);
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 12px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: 32px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GUESSME – HİZMET ŞARTLARI &bull; TERMS OF SERVICE</h1>
+            <p>Beni Ne Kadar Tanıyorsun? &bull; How Well Do You Know Me?</p>
+        </header>
+
+        <div class="lang-switcher">
+            <button id="btn-tr" class="lang-btn active" onclick="switchLang('tr')">TÜRKÇE</button>
+            <button id="btn-en" class="lang-btn" onclick="switchLang('en')">ENGLISH</button>
+        </div>
+
+        <div id="content-tr" class="lang-section active">
+            <div class="meta-card">
+                <div class="meta-item">
+                    <strong>SON GÜNCELLEME</strong>
+                    9 Aralık 2026
+                </div>
+                <div class="meta-item">
+                    <strong>UYGULAMA ADI</strong>
+                    GuessMe
+                </div>
+                <div class="meta-item">
+                    <strong>HİZMET SAĞLAYICI</strong>
+                    Sonnur Örnek / Tigers Medya ve Tasarım
+                </div>
+                <div class="meta-item">
+                    <strong>İLETİŞİM E-POSTA</strong>
+                    <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>
+                </div>
+            </div>
+
+            <section>
+                <h2>1. HİZMETİN KAPSAMI VE KULLANIM KURALLARI</h2>
+                <ul>
+                    <li>GuessMe; arkadaşların, çiftlerin, ailelerin ve sosyal grupların birbirini ne kadar tanıdığını ölçmeye yönelik eğlence amaçlı bir sosyal mobil quiz oyunudur.</li>
+                    <li>Uygulama, misafir modunda ve yerel cihaz depolamasıyla çalışabilir; bazı sosyal, sıralama, reklam veya satın alma özellikleri kademeli olarak sunulabilir veya gelecekteki sunucu/altyapı güncellemeleriyle genişletilebilir.</li>
+                    <li>Uygulamayı yalnızca yasalara, genel ahlaka ve bu Koşullara uygun amaçlarla kullanmayı kabul edersiniz.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. KULLANICI İÇERİĞİ VE TOPLULUK KURALLARI</h2>
+                <p>Kullanıcılar kendi özel sorularını ve cevaplarını oluşturabilir, arkadaşlarıyla test paylaşabilir ve ileride aktifleşen sosyal/çevrimiçi özelliklerde etkileşim kurabilir. Aşağıdaki içeriklerin oluşturulması veya paylaşılması yasaktır:</p>
+                <ul>
+                    <li>Hakaret, nefret söylemi, taciz, zorbalık, tehdit veya ayrımcılık içeren ifadeler,</li>
+                    <li>Yasadışı, müstehcen, şiddet özendirici veya üçüncü kişilerin haklarını ihlal eden içerikler,</li>
+                    <li>Spam, yanıltıcı bağlantılar veya kötü amaçlı yönlendirmeler.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. FİKRİ MÜLKİYET HAKLARI</h2>
+                <ul>
+                    <li>GuessMe uygulaması, adı, sloganları ("Beni Ne Kadar Tanıyorsun?" / "How Well Do You Know Me?"), arayüz tasarımları, görselleri, soru havuzu ve yazılım bileşenleri <strong>Sonnur Örnek / Tigers Medya ve Tasarım</strong>'a aittir veya ilgili hak sahipleriyle lisanslı olarak kullanılır.</li>
+                    <li>Kullanıcılar, kendi oluşturdukları kişisel soruların içeriğinden sorumludur ve izinsiz kopyalama, tersine mühendislik veya ticari istismar yapamazlar.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. REKLAMLAR VE GUESSME PREMIUM (UYGULAMA İÇİ SATIN ALMA)</h2>
+                <ul>
+                    <li>Uygulamada Google AdMob reklam altyapısı (ana ekran banner alanları, oyun sonu kontrollü geçiş reklamları ve isteğe bağlı ödüllü reklamlar; soru aralarında reklam gösterilmez) yer alabilir.</li>
+                    <li><strong>GuessMe Premium</strong> kapsamında sunulan ücretli özellikler veya abonelikler (özel temalar, özel avatarlar, gelişmiş istatistikler, premium soru kategorileri veya reklamsız kullanım), Google Play Billing altyapısı ve ilgili mağaza koşullarına tabidir.</li>
+                    <li>Destek ve satın alma taleplerinizi <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a> adresine iletebilirsiniz.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. SORUMLULUĞUN SINIRLANDIRILMASI</h2>
+                <p>GuessMe eğlence ve sosyal etkileşim amacıyla sunulmaktadır. Kesintisiz veya hatasız çalışma garantisi verilmez; cihaz depolama temizliği, uygulama kaldırma veya teknik aksaklıklar nedeniyle yerel verilerin kaybolmasından geliştirici sorumlu tutulamaz (zorunlu yasal sorumluluklar saklıdır).</p>
+            </section>
+
+            <section>
+                <h2>6. KOŞULLARDA DEĞİŞİKLİK VE İLETİŞİM</h2>
+                <p>Bu Koşullar uygulama özellikleri veya yasal düzenlemeler doğrultusunda güncellenebilir ve yayımlandığı tarihte yürürlüğe girer. İletişim için: <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>.</p>
+            </section>
+        </div>
+
+        <div id="content-en" class="lang-section">
+            <div class="meta-card">
+                <div class="meta-item">
+                    <strong>LAST UPDATED</strong>
+                    December 9, 2026
+                </div>
+                <div class="meta-item">
+                    <strong>APPLICATION NAME</strong>
+                    GuessMe
+                </div>
+                <div class="meta-item">
+                    <strong>SERVICE PROVIDER</strong>
+                    Sonnur Örnek / Tigers Medya ve Tasarım
+                </div>
+                <div class="meta-item">
+                    <strong>CONTACT EMAIL</strong>
+                    <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>
+                </div>
+            </div>
+
+            <section>
+                <h2>1. SCOPE OF SERVICE AND ACCEPTABLE USE</h2>
+                <ul>
+                    <li>GuessMe is an entertainment social quiz game designed for friends, couples, families, and social groups to see how well they know one another.</li>
+                    <li>The Application may operate in guest mode with local device storage, while certain social, leaderboard, advertising, or purchase features may be introduced progressively or expanded through future backend/infrastructure updates.</li>
+                    <li>You agree to use the Application only in compliance with applicable laws and these Terms.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. USER CONTENT AND COMMUNITY RULES</h2>
+                <p>Users may create custom questions and answers, share quizzes with friends, and interact in social/online features when enabled. Creating or sharing the following is prohibited:</p>
+                <ul>
+                    <li>Harassment, hate speech, bullying, threats, or discriminatory content,</li>
+                    <li>Illegal, sexually explicit, violent, or rights-infringing material,</li>
+                    <li>Spam, misleading links, or malicious redirects.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. INTELLECTUAL PROPERTY</h2>
+                <ul>
+                    <li>The GuessMe application, name, taglines ("How Well Do You Know Me?" / "Beni Ne Kadar Tanıyorsun?"), UI designs, visuals, question bank, and software components belong to <strong>Sonnur Örnek / Tigers Medya ve Tasarım</strong> or are used under license.</li>
+                    <li>Users are responsible for their own custom questions and may not copy, reverse-engineer, or commercially exploit the Application without authorization.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. ADS AND GUESSME PREMIUM (IN-APP PURCHASES)</h2>
+                <ul>
+                    <li>The Application may include Google AdMob advertising infrastructure (home screen banners, controlled post-game interstitial ads, and optional rewarded ads; no ads between questions).</li>
+                    <li>Paid features or subscriptions under <strong>GuessMe Premium</strong> (such as custom themes, custom avatars, advanced statistics, premium question categories, or ad-free usage) are subject to Google Play Billing and applicable store terms.</li>
+                    <li>For support or purchase inquiries, contact <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. LIMITATION OF LIABILITY</h2>
+                <p>GuessMe is provided for entertainment and social interaction. Uninterrupted or error-free operation is not guaranteed, and the developer is not liable for loss of local data caused by clearing app data, uninstalling the app, or technical issues, except where liability cannot be excluded by mandatory law.</p>
+            </section>
+
+            <section>
+                <h2>6. CHANGES TO TERMS AND CONTACT</h2>
+                <p>These Terms may be updated to reflect feature or legal changes and take effect upon publication. Contact: <a href="mailto:sonnurornek61@gmail.com">sonnurornek61@gmail.com</a>.</p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 GuessMe &bull; Sonnur Örnek / Tigers Medya ve Tasarım. Tüm hakları saklıdır / All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('content-tr').classList.remove('active');
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('btn-tr').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            document.documentElement.lang = lang;
+        }
+    </script>
+</body>
+</html>
